@@ -1,6 +1,6 @@
 {
-  "datasetUpdatedAt": "2026-11-30T15:23:17.254Z",
-  "ansemPriceUsd": 0.01749,
+  "datasetUpdatedAt": "2026-12-01T22:35:29.072Z",
+  "ansemPriceUsd": 0.0203,
   "rewardSource": "BusbejBxcb74pQ5uDfTzNgN2vmcqAMPh4q7tkZaUEnMb",
   "holders": [
     {
@@ -19,8 +19,8 @@
       "lastSignature": null,
       "rewardCursorSignature": null,
       "rank": 1,
-      "noizBalance": 97070331.223309,
-      "supplyPercentage": 10.186193,
+      "noizBalance": 147681367.50415,
+      "supplyPercentage": 15.497123,
       "tokenAccount": "8TJYNZ8CauLEzb8Mnp9wW3U9kRPAUU9aBTN8ECFTf5Kq"
     },
     {
@@ -52,7 +52,7 @@
       "rewardingSince": "2026-09-22T13:36:35.000Z",
       "earnedInDays": 11.364291,
       "ansemEarned": 2212.91108,
-      "ansemUsdValue": 38.703815,
+      "ansemUsdValue": 44.922095,
       "rewardCount": 1494,
       "firstRewardAt": "2026-09-22T13:36:35.000Z",
       "lastRewardAt": "2026-10-03T21:15:27.000Z",
@@ -83,7 +83,7 @@
       "tokenAccount": "DYCixejJfiuuxTeVZRr3D24kYuQc54txW3euhS6sE5k5"
     },
     {
-      "wallet": "GJ99DCER7eKyAZ1xFCaaEhw3gNajBBVrxSKhKDiyQEuM",
+      "wallet": "AbYt8TLXC1EiUEesVC8fuiJU9LoSbxFnbdzxCRaNNb2f",
       "label": null,
       "rewardStatus": "pending",
       "pendingReason": "Historical rewards require a deliberate manual initialization.",
@@ -98,9 +98,9 @@
       "lastSignature": null,
       "rewardCursorSignature": null,
       "rank": 5,
-      "noizBalance": 25460756.275304,
-      "supplyPercentage": 2.671755,
-      "tokenAccount": "EwkkUVjtA2ApPaYmvdVistRa6SuBhpDLqycu2KH9KijZ"
+      "noizBalance": 24952165.951276,
+      "supplyPercentage": 2.618385,
+      "tokenAccount": "22h2E1hVwghGm7h2MMvrUWi8SP4zLQa71PmwKuEfobRz"
     }
   ],
   "ansem": {
@@ -111,7 +111,7 @@
     "rewardingSince": "2026-09-12T23:23:36.000Z",
     "earnedInDays": 20.956641,
     "ansemEarned": 25703.560764,
-    "ansemUsdValue": 449.555278,
+    "ansemUsdValue": 521.782284,
     "rewardCount": 2607,
     "firstRewardAt": "2026-09-12T23:23:36.000Z",
     "lastRewardAt": "2026-10-03T21:15:38.000Z",
@@ -122,8 +122,8 @@
     "rewardCursorSignature": null,
     "tokenAccount": null
   },
-  "rankingUpdatedAt": "2026-11-30T15:23:17.254Z",
-  "priceUpdatedAt": "2026-11-30T15:23:17.254Z",
+  "rankingUpdatedAt": "2026-12-01T22:35:29.072Z",
+  "priceUpdatedAt": "2026-12-01T22:35:29.072Z",
   "rewardsUpdatedAt": "2026-10-03T22:21:09.761Z",
   "holderHistory": {
     "2nKeNVKDFsj6zGsU1DzgxRzXPKhxxFvCDhA9d5V3wT21": {
@@ -153,7 +153,7 @@
       "rewardingSince": "2026-09-22T13:36:35.000Z",
       "earnedInDays": 11.364291,
       "ansemEarned": 2212.91108,
-      "ansemUsdValue": 38.703815,
+      "ansemUsdValue": 44.922095,
       "rewardCount": 1494,
       "firstRewardAt": "2026-09-22T13:36:35.000Z",
       "lastRewardAt": "2026-10-03T21:15:27.000Z",
@@ -171,7 +171,7 @@
       "rewardingSince": "2026-09-12T23:23:36.000Z",
       "earnedInDays": 20.956641,
       "ansemEarned": 25703.560764,
-      "ansemUsdValue": 449.555278,
+      "ansemUsdValue": 521.782284,
       "rewardCount": 2607,
       "firstRewardAt": "2026-09-12T23:23:36.000Z",
       "lastRewardAt": "2026-10-03T21:15:38.000Z",
@@ -274,8 +274,8 @@
       "lastSignature": null,
       "rewardCursorSignature": null,
       "rank": 5,
-      "noizBalance": 22672478.6306,
-      "supplyPercentage": 2.379153,
+      "noizBalance": 24952165.951276,
+      "supplyPercentage": 2.618385,
       "tokenAccount": "22h2E1hVwghGm7h2MMvrUWi8SP4zLQa71PmwKuEfobRz"
     },
     "2MANmSCZQqfgy2NqLiZ6rT12A2g8VuZZh7LLPEZjFozQ": {
@@ -334,8 +334,8 @@
       "lastSignature": null,
       "rewardCursorSignature": null,
       "rank": 1,
-      "noizBalance": 97070331.223309,
-      "supplyPercentage": 10.186193,
+      "noizBalance": 147681367.50415,
+      "supplyPercentage": 15.497123,
       "tokenAccount": "8TJYNZ8CauLEzb8Mnp9wW3U9kRPAUU9aBTN8ECFTf5Kq"
     },
     "FHGfMfSFdxDsmVP9own9Yqp2GLyZfuzLfrE7kLjR26ap": {
@@ -542,7 +542,7 @@
   "updateState": {
     "version": 2,
     "lastDailyRun": {
-      "completedAt": "2026-11-30T15:23:17.254Z",
+      "completedAt": "2026-12-01T22:35:29.072Z",
       "estimatedHeliusCredits": 50,
       "rpcCalls": 5,
       "retries": 0,
