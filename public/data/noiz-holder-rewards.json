@@ -1,6 +1,6 @@
 {
-  "datasetUpdatedAt": "2026-12-04T05:11:30.531Z",
-  "ansemPriceUsd": 0.01694,
+  "datasetUpdatedAt": "2026-12-05T13:17:15.035Z",
+  "ansemPriceUsd": 0.01397,
   "rewardSource": "BusbejBxcb74pQ5uDfTzNgN2vmcqAMPh4q7tkZaUEnMb",
   "holders": [
     {
@@ -19,19 +19,19 @@
       "lastSignature": null,
       "rewardCursorSignature": null,
       "rank": 1,
-      "noizBalance": 127950433.535654,
-      "supplyPercentage": 13.426634,
+      "noizBalance": 70221536.390367,
+      "supplyPercentage": 7.368782,
       "tokenAccount": "8TJYNZ8CauLEzb8Mnp9wW3U9kRPAUU9aBTN8ECFTf5Kq"
     },
     {
-      "wallet": "42UKAPTERYnvJWcozV1DJnvaY21KJcGxMKe2q8H5ftvj",
+      "wallet": "BpY4WJD6QjMxgjSr6XkMG3pMAA9feHpKGfWUDmGUUvMN",
       "label": null,
       "rewardStatus": "pending",
       "pendingReason": "Historical rewards require a deliberate manual initialization.",
       "rewardingSince": null,
       "earnedInDays": null,
       "ansemEarned": null,
-      "ansemEarnedRaw": "0",
+      "ansemEarnedRaw": null,
       "ansemUsdValue": null,
       "rewardCount": null,
       "firstRewardAt": null,
@@ -39,28 +39,9 @@
       "lastSignature": null,
       "rewardCursorSignature": null,
       "rank": 2,
-      "noizBalance": 30632210.717147,
-      "supplyPercentage": 3.214428,
-      "tokenAccount": "831r8C9s6wsDUmE6ev6e8dcjDursDuBadDKhdcwVHfNc"
-    },
-    {
-      "rank": 3,
-      "wallet": "7mhFPm6SSXu3VM9spvERxTt6nbLVZAnGFgUVLTMvt3Kn",
-      "label": null,
-      "noizBalance": 27277851.55321,
-      "supplyPercentage": 2.862434,
-      "rewardingSince": "2026-09-22T13:36:35.000Z",
-      "earnedInDays": 11.364291,
-      "ansemEarned": 2212.91108,
-      "ansemUsdValue": 37.486714,
-      "rewardCount": 1494,
-      "firstRewardAt": "2026-09-22T13:36:35.000Z",
-      "lastRewardAt": "2026-10-03T21:15:27.000Z",
-      "lastSignature": "3UbNBhWsGUxAgJgy4yMA5tK8kgPfBRcFa6X3NBdp1QwK7262jPV7kG6LrCH2W3766io1dcRjA6nTvdYZPnYLyem2v",
-      "rewardStatus": "ready",
-      "ansemEarnedRaw": "2212911080",
-      "rewardCursorSignature": null,
-      "tokenAccount": "RcgovyD2AaQPnpb9ne8B35FJ9pWQFNpyFdfEPNoKVYh"
+      "noizBalance": 31756199.218095,
+      "supplyPercentage": 3.332375,
+      "tokenAccount": "A3ExoZBCjiYPrM83u5dm8ysgUpwAs9iEmtuYw2uw6kS6"
     },
     {
       "wallet": "FHGfMfSFdxDsmVP9own9Yqp2GLyZfuzLfrE7kLjR26ap",
@@ -77,13 +58,13 @@
       "lastRewardAt": null,
       "lastSignature": null,
       "rewardCursorSignature": null,
-      "rank": 4,
-      "noizBalance": 26467465.387776,
-      "supplyPercentage": 2.777395,
+      "rank": 3,
+      "noizBalance": 30781908.74023,
+      "supplyPercentage": 3.230136,
       "tokenAccount": "DYCixejJfiuuxTeVZRr3D24kYuQc54txW3euhS6sE5k5"
     },
     {
-      "wallet": "AbYt8TLXC1EiUEesVC8fuiJU9LoSbxFnbdzxCRaNNb2f",
+      "wallet": "42UKAPTERYnvJWcozV1DJnvaY21KJcGxMKe2q8H5ftvj",
       "label": null,
       "rewardStatus": "pending",
       "pendingReason": "Historical rewards require a deliberate manual initialization.",
@@ -97,10 +78,29 @@
       "lastRewardAt": null,
       "lastSignature": null,
       "rewardCursorSignature": null,
+      "rank": 4,
+      "noizBalance": 30632210.717147,
+      "supplyPercentage": 3.214428,
+      "tokenAccount": "831r8C9s6wsDUmE6ev6e8dcjDursDuBadDKhdcwVHfNc"
+    },
+    {
       "rank": 5,
-      "noizBalance": 24952165.951276,
-      "supplyPercentage": 2.618385,
-      "tokenAccount": "22h2E1hVwghGm7h2MMvrUWi8SP4zLQa71PmwKuEfobRz"
+      "wallet": "7mhFPm6SSXu3VM9spvERxTt6nbLVZAnGFgUVLTMvt3Kn",
+      "label": null,
+      "noizBalance": 27277851.55321,
+      "supplyPercentage": 2.862434,
+      "rewardingSince": "2026-09-22T13:36:35.000Z",
+      "earnedInDays": 11.364291,
+      "ansemEarned": 2212.91108,
+      "ansemUsdValue": 30.914368,
+      "rewardCount": 1494,
+      "firstRewardAt": "2026-09-22T13:36:35.000Z",
+      "lastRewardAt": "2026-10-03T21:15:27.000Z",
+      "lastSignature": "3UbNBhWsGUxAgJgy4yMA5tK8kgPfBRcFa6X3NBdp1QwK7262jPV7kG6LrCH2W3766io1dcRjA6nTvdYZPnYLyem2v",
+      "rewardStatus": "ready",
+      "ansemEarnedRaw": "2212911080",
+      "rewardCursorSignature": null,
+      "tokenAccount": "RcgovyD2AaQPnpb9ne8B35FJ9pWQFNpyFdfEPNoKVYh"
     }
   ],
   "ansem": {
@@ -111,7 +111,7 @@
     "rewardingSince": "2026-09-12T23:23:36.000Z",
     "earnedInDays": 20.956641,
     "ansemEarned": 25703.560764,
-    "ansemUsdValue": 435.418319,
+    "ansemUsdValue": 359.078744,
     "rewardCount": 2607,
     "firstRewardAt": "2026-09-12T23:23:36.000Z",
     "lastRewardAt": "2026-10-03T21:15:38.000Z",
@@ -122,8 +122,8 @@
     "rewardCursorSignature": null,
     "tokenAccount": null
   },
-  "rankingUpdatedAt": "2026-12-04T05:11:30.531Z",
-  "priceUpdatedAt": "2026-12-04T05:11:30.531Z",
+  "rankingUpdatedAt": "2026-12-05T13:17:15.035Z",
+  "priceUpdatedAt": "2026-12-05T13:17:15.035Z",
   "rewardsUpdatedAt": "2026-10-03T22:21:09.761Z",
   "holderHistory": {
     "2nKeNVKDFsj6zGsU1DzgxRzXPKhxxFvCDhA9d5V3wT21": {
@@ -145,7 +145,7 @@
       "rewardCursorSignature": null
     },
     "7mhFPm6SSXu3VM9spvERxTt6nbLVZAnGFgUVLTMvt3Kn": {
-      "rank": 3,
+      "rank": 5,
       "wallet": "7mhFPm6SSXu3VM9spvERxTt6nbLVZAnGFgUVLTMvt3Kn",
       "label": null,
       "noizBalance": 27277851.55321,
@@ -153,7 +153,7 @@
       "rewardingSince": "2026-09-22T13:36:35.000Z",
       "earnedInDays": 11.364291,
       "ansemEarned": 2212.91108,
-      "ansemUsdValue": 37.486714,
+      "ansemUsdValue": 30.914368,
       "rewardCount": 1494,
       "firstRewardAt": "2026-09-22T13:36:35.000Z",
       "lastRewardAt": "2026-10-03T21:15:27.000Z",
@@ -171,7 +171,7 @@
       "rewardingSince": "2026-09-12T23:23:36.000Z",
       "earnedInDays": 20.956641,
       "ansemEarned": 25703.560764,
-      "ansemUsdValue": 435.418319,
+      "ansemUsdValue": 359.078744,
       "rewardCount": 2607,
       "firstRewardAt": "2026-09-12T23:23:36.000Z",
       "lastRewardAt": "2026-10-03T21:15:38.000Z",
@@ -334,8 +334,8 @@
       "lastSignature": null,
       "rewardCursorSignature": null,
       "rank": 1,
-      "noizBalance": 127950433.535654,
-      "supplyPercentage": 13.426634,
+      "noizBalance": 70221536.390367,
+      "supplyPercentage": 7.368782,
       "tokenAccount": "8TJYNZ8CauLEzb8Mnp9wW3U9kRPAUU9aBTN8ECFTf5Kq"
     },
     "FHGfMfSFdxDsmVP9own9Yqp2GLyZfuzLfrE7kLjR26ap": {
@@ -353,9 +353,9 @@
       "lastRewardAt": null,
       "lastSignature": null,
       "rewardCursorSignature": null,
-      "rank": 4,
-      "noizBalance": 26467465.387776,
-      "supplyPercentage": 2.777395,
+      "rank": 3,
+      "noizBalance": 30781908.74023,
+      "supplyPercentage": 3.230136,
       "tokenAccount": "DYCixejJfiuuxTeVZRr3D24kYuQc54txW3euhS6sE5k5"
     },
     "8dut5xTs5V7EG9ccek11xDG5eBHkfYc3NdqcxjtWNsbS": {
@@ -533,16 +533,36 @@
       "lastRewardAt": null,
       "lastSignature": null,
       "rewardCursorSignature": null,
-      "rank": 2,
+      "rank": 4,
       "noizBalance": 30632210.717147,
       "supplyPercentage": 3.214428,
       "tokenAccount": "831r8C9s6wsDUmE6ev6e8dcjDursDuBadDKhdcwVHfNc"
+    },
+    "BpY4WJD6QjMxgjSr6XkMG3pMAA9feHpKGfWUDmGUUvMN": {
+      "wallet": "BpY4WJD6QjMxgjSr6XkMG3pMAA9feHpKGfWUDmGUUvMN",
+      "label": null,
+      "rewardStatus": "pending",
+      "pendingReason": "Historical rewards require a deliberate manual initialization.",
+      "rewardingSince": null,
+      "earnedInDays": null,
+      "ansemEarned": null,
+      "ansemEarnedRaw": null,
+      "ansemUsdValue": null,
+      "rewardCount": null,
+      "firstRewardAt": null,
+      "lastRewardAt": null,
+      "lastSignature": null,
+      "rewardCursorSignature": null,
+      "rank": 2,
+      "noizBalance": 31756199.218095,
+      "supplyPercentage": 3.332375,
+      "tokenAccount": "A3ExoZBCjiYPrM83u5dm8ysgUpwAs9iEmtuYw2uw6kS6"
     }
   },
   "updateState": {
     "version": 2,
     "lastDailyRun": {
-      "completedAt": "2026-12-04T05:11:30.531Z",
+      "completedAt": "2026-12-05T13:17:15.035Z",
       "estimatedHeliusCredits": 50,
       "rpcCalls": 5,
       "retries": 0,
