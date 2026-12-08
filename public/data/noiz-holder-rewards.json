@@ -1,6 +1,6 @@
 {
-  "datasetUpdatedAt": "2026-12-07T15:14:37.103Z",
-  "ansemPriceUsd": 0.01679,
+  "datasetUpdatedAt": "2026-12-08T15:28:22.574Z",
+  "ansemPriceUsd": 0.02008,
   "rewardSource": "BusbejBxcb74pQ5uDfTzNgN2vmcqAMPh4q7tkZaUEnMb",
   "holders": [
     {
@@ -92,7 +92,7 @@
       "rewardingSince": "2026-09-22T13:36:35.000Z",
       "earnedInDays": 11.364291,
       "ansemEarned": 2212.91108,
-      "ansemUsdValue": 37.154777,
+      "ansemUsdValue": 44.435254,
       "rewardCount": 1494,
       "firstRewardAt": "2026-09-22T13:36:35.000Z",
       "lastRewardAt": "2026-10-03T21:15:27.000Z",
@@ -111,7 +111,7 @@
     "rewardingSince": "2026-09-12T23:23:36.000Z",
     "earnedInDays": 20.956641,
     "ansemEarned": 25703.560764,
-    "ansemUsdValue": 431.562785,
+    "ansemUsdValue": 516.1275,
     "rewardCount": 2607,
     "firstRewardAt": "2026-09-12T23:23:36.000Z",
     "lastRewardAt": "2026-10-03T21:15:38.000Z",
@@ -122,8 +122,8 @@
     "rewardCursorSignature": null,
     "tokenAccount": null
   },
-  "rankingUpdatedAt": "2026-12-07T15:14:37.103Z",
-  "priceUpdatedAt": "2026-12-07T15:14:37.103Z",
+  "rankingUpdatedAt": "2026-12-08T15:28:22.574Z",
+  "priceUpdatedAt": "2026-12-08T15:28:22.574Z",
   "rewardsUpdatedAt": "2026-10-03T22:21:09.761Z",
   "holderHistory": {
     "2nKeNVKDFsj6zGsU1DzgxRzXPKhxxFvCDhA9d5V3wT21": {
@@ -153,7 +153,7 @@
       "rewardingSince": "2026-09-22T13:36:35.000Z",
       "earnedInDays": 11.364291,
       "ansemEarned": 2212.91108,
-      "ansemUsdValue": 37.154777,
+      "ansemUsdValue": 44.435254,
       "rewardCount": 1494,
       "firstRewardAt": "2026-09-22T13:36:35.000Z",
       "lastRewardAt": "2026-10-03T21:15:27.000Z",
@@ -171,7 +171,7 @@
       "rewardingSince": "2026-09-12T23:23:36.000Z",
       "earnedInDays": 20.956641,
       "ansemEarned": 25703.560764,
-      "ansemUsdValue": 431.562785,
+      "ansemUsdValue": 516.1275,
       "rewardCount": 2607,
       "firstRewardAt": "2026-09-12T23:23:36.000Z",
       "lastRewardAt": "2026-10-03T21:15:38.000Z",
@@ -562,7 +562,7 @@
   "updateState": {
     "version": 2,
     "lastDailyRun": {
-      "completedAt": "2026-12-07T15:14:37.103Z",
+      "completedAt": "2026-12-08T15:28:22.574Z",
       "estimatedHeliusCredits": 50,
       "rpcCalls": 5,
       "retries": 0,
