@@ -1,6 +1,6 @@
 {
-  "datasetUpdatedAt": "2026-12-11T20:48:18.138Z",
-  "ansemPriceUsd": 0.01791,
+  "datasetUpdatedAt": "2026-12-12T19:36:49.882Z",
+  "ansemPriceUsd": 0.01766,
   "rewardSource": "BusbejBxcb74pQ5uDfTzNgN2vmcqAMPh4q7tkZaUEnMb",
   "holders": [
     {
@@ -112,7 +112,7 @@
     "rewardingSince": "2026-09-12T23:23:36.000Z",
     "earnedInDays": 20.956641,
     "ansemEarned": 25703.560764,
-    "ansemUsdValue": 460.350773,
+    "ansemUsdValue": 453.924883,
     "rewardCount": 2607,
     "firstRewardAt": "2026-09-12T23:23:36.000Z",
     "lastRewardAt": "2026-10-03T21:15:38.000Z",
@@ -123,8 +123,8 @@
     "rewardCursorSignature": null,
     "tokenAccount": null
   },
-  "rankingUpdatedAt": "2026-12-11T20:48:18.138Z",
-  "priceUpdatedAt": "2026-12-11T20:48:18.138Z",
+  "rankingUpdatedAt": "2026-12-12T19:36:49.882Z",
+  "priceUpdatedAt": "2026-12-12T19:36:49.882Z",
   "rewardsUpdatedAt": "2026-10-03T22:21:09.761Z",
   "holderHistory": {
     "2nKeNVKDFsj6zGsU1DzgxRzXPKhxxFvCDhA9d5V3wT21": {
@@ -172,7 +172,7 @@
       "rewardingSince": "2026-09-12T23:23:36.000Z",
       "earnedInDays": 20.956641,
       "ansemEarned": 25703.560764,
-      "ansemUsdValue": 460.350773,
+      "ansemUsdValue": 453.924883,
       "rewardCount": 2607,
       "firstRewardAt": "2026-09-12T23:23:36.000Z",
       "lastRewardAt": "2026-10-03T21:15:38.000Z",
@@ -583,7 +583,7 @@
   "updateState": {
     "version": 2,
     "lastDailyRun": {
-      "completedAt": "2026-12-11T20:48:18.138Z",
+      "completedAt": "2026-12-12T19:36:49.882Z",
       "estimatedHeliusCredits": 50,
       "rpcCalls": 5,
       "retries": 0,
