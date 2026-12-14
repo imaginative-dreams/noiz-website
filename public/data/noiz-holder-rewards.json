@@ -1,6 +1,6 @@
 {
-  "datasetUpdatedAt": "2026-12-13T19:01:57.215Z",
-  "ansemPriceUsd": 0.01769,
+  "datasetUpdatedAt": "2026-12-14T20:48:16.675Z",
+  "ansemPriceUsd": 0.01674,
   "rewardSource": "BusbejBxcb74pQ5uDfTzNgN2vmcqAMPh4q7tkZaUEnMb",
   "holders": [
     {
@@ -39,8 +39,8 @@
       "lastSignature": null,
       "rewardCursorSignature": null,
       "rank": 2,
-      "noizBalance": 34731024.623246,
-      "supplyPercentage": 3.644544,
+      "noizBalance": 35295839.416317,
+      "supplyPercentage": 3.703814,
       "tokenAccount": "5swpbUYMrVv3k9o5A3oeb8EgqJuZWkz9QVpgDnSyWCpU"
     },
     {
@@ -112,7 +112,7 @@
     "rewardingSince": "2026-09-12T23:23:36.000Z",
     "earnedInDays": 20.956641,
     "ansemEarned": 25703.560764,
-    "ansemUsdValue": 454.69599,
+    "ansemUsdValue": 430.277607,
     "rewardCount": 2607,
     "firstRewardAt": "2026-09-12T23:23:36.000Z",
     "lastRewardAt": "2026-10-03T21:15:38.000Z",
@@ -123,8 +123,8 @@
     "rewardCursorSignature": null,
     "tokenAccount": null
   },
-  "rankingUpdatedAt": "2026-12-13T19:01:57.215Z",
-  "priceUpdatedAt": "2026-12-13T19:01:57.215Z",
+  "rankingUpdatedAt": "2026-12-14T20:48:16.675Z",
+  "priceUpdatedAt": "2026-12-14T20:48:16.675Z",
   "rewardsUpdatedAt": "2026-10-03T22:21:09.761Z",
   "holderHistory": {
     "2nKeNVKDFsj6zGsU1DzgxRzXPKhxxFvCDhA9d5V3wT21": {
@@ -172,7 +172,7 @@
       "rewardingSince": "2026-09-12T23:23:36.000Z",
       "earnedInDays": 20.956641,
       "ansemEarned": 25703.560764,
-      "ansemUsdValue": 454.69599,
+      "ansemUsdValue": 430.277607,
       "rewardCount": 2607,
       "firstRewardAt": "2026-09-12T23:23:36.000Z",
       "lastRewardAt": "2026-10-03T21:15:38.000Z",
@@ -575,15 +575,15 @@
       "lastSignature": null,
       "rewardCursorSignature": null,
       "rank": 2,
-      "noizBalance": 34731024.623246,
-      "supplyPercentage": 3.644544,
+      "noizBalance": 35295839.416317,
+      "supplyPercentage": 3.703814,
       "tokenAccount": "5swpbUYMrVv3k9o5A3oeb8EgqJuZWkz9QVpgDnSyWCpU"
     }
   },
   "updateState": {
     "version": 2,
     "lastDailyRun": {
-      "completedAt": "2026-12-13T19:01:57.215Z",
+      "completedAt": "2026-12-14T20:48:16.675Z",
       "estimatedHeliusCredits": 50,
       "rpcCalls": 5,
       "retries": 0,
