@@ -1,6 +1,6 @@
 {
-  "datasetUpdatedAt": "2027-01-01T12:46:12.558Z",
-  "ansemPriceUsd": 0.01644,
+  "datasetUpdatedAt": "2027-01-02T11:26:53.607Z",
+  "ansemPriceUsd": 0.01573,
   "rewardSource": "BusbejBxcb74pQ5uDfTzNgN2vmcqAMPh4q7tkZaUEnMb",
   "holders": [
     {
@@ -19,8 +19,8 @@
       "lastSignature": null,
       "rewardCursorSignature": null,
       "rank": 1,
-      "noizBalance": 50669627.307541,
-      "supplyPercentage": 5.317114,
+      "noizBalance": 74220712.154857,
+      "supplyPercentage": 7.788492,
       "tokenAccount": "Avz7idzPunewYmnGgQYmE9TgYaFR6P39bx31GeqZoneR"
     },
     {
@@ -39,8 +39,8 @@
       "lastSignature": null,
       "rewardCursorSignature": null,
       "rank": 2,
-      "noizBalance": 40886963.19502,
-      "supplyPercentage": 4.290551,
+      "noizBalance": 41001903.884407,
+      "supplyPercentage": 4.302613,
       "tokenAccount": "5swpbUYMrVv3k9o5A3oeb8EgqJuZWkz9QVpgDnSyWCpU"
     },
     {
@@ -112,7 +112,7 @@
     "rewardingSince": "2026-09-12T23:23:36.000Z",
     "earnedInDays": 20.956641,
     "ansemEarned": 25703.560764,
-    "ansemUsdValue": 422.566539,
+    "ansemUsdValue": 404.317011,
     "rewardCount": 2607,
     "firstRewardAt": "2026-09-12T23:23:36.000Z",
     "lastRewardAt": "2026-10-03T21:15:38.000Z",
@@ -123,8 +123,8 @@
     "rewardCursorSignature": null,
     "tokenAccount": null
   },
-  "rankingUpdatedAt": "2027-01-01T12:46:12.558Z",
-  "priceUpdatedAt": "2027-01-01T12:46:12.558Z",
+  "rankingUpdatedAt": "2027-01-02T11:26:53.607Z",
+  "priceUpdatedAt": "2027-01-02T11:26:53.607Z",
   "rewardsUpdatedAt": "2026-10-03T22:21:09.761Z",
   "holderHistory": {
     "2nKeNVKDFsj6zGsU1DzgxRzXPKhxxFvCDhA9d5V3wT21": {
@@ -172,7 +172,7 @@
       "rewardingSince": "2026-09-12T23:23:36.000Z",
       "earnedInDays": 20.956641,
       "ansemEarned": 25703.560764,
-      "ansemUsdValue": 422.566539,
+      "ansemUsdValue": 404.317011,
       "rewardCount": 2607,
       "firstRewardAt": "2026-09-12T23:23:36.000Z",
       "lastRewardAt": "2026-10-03T21:15:38.000Z",
@@ -575,8 +575,8 @@
       "lastSignature": null,
       "rewardCursorSignature": null,
       "rank": 2,
-      "noizBalance": 40886963.19502,
-      "supplyPercentage": 4.290551,
+      "noizBalance": 41001903.884407,
+      "supplyPercentage": 4.302613,
       "tokenAccount": "5swpbUYMrVv3k9o5A3oeb8EgqJuZWkz9QVpgDnSyWCpU"
     },
     "GYpqWGwNLtZUkP7UrG3fEifnhyEszqiJFfgPDpDPSPX4": {
@@ -595,15 +595,15 @@
       "lastSignature": null,
       "rewardCursorSignature": null,
       "rank": 1,
-      "noizBalance": 50669627.307541,
-      "supplyPercentage": 5.317114,
+      "noizBalance": 74220712.154857,
+      "supplyPercentage": 7.788492,
       "tokenAccount": "Avz7idzPunewYmnGgQYmE9TgYaFR6P39bx31GeqZoneR"
     }
   },
   "updateState": {
     "version": 2,
     "lastDailyRun": {
-      "completedAt": "2027-01-01T12:46:12.558Z",
+      "completedAt": "2027-01-02T11:26:53.607Z",
       "estimatedHeliusCredits": 50,
       "rpcCalls": 5,
       "retries": 0,
